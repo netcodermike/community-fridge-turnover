@@ -1,0 +1,26 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "items": {
+      "Milk": {
+        "remaining": 0,
+        "served": 0,
+        "unmet": 2
+      },
+      "Rice": {
+        "remaining": 2,
+        "served": 9,
+        "unmet": 0
+      }
+    },
+    "remaining_batches": {
+      "Milk": [],
+      "Rice": [
+        2
+      ]
+    }
+  }
+}
