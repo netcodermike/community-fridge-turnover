@@ -19,3 +19,7 @@ Events are ordered arrivals or pickups with a positive quantity. Pickups use old
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `unmet_by_item`
+
+List only items with unmet demand, preserving earlier shortages after restocking. Input files support UTF-8 with or without a byte order mark.
